@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 public  class Student {
+    //test
     private String name;
     private String family;
     private String adress;
