@@ -10,6 +10,7 @@ public class OptionalWithJAVA8 {
 
     public  void testOptional()
     {
+        //test
         Integer value1 = null;
         Integer value2 = new Integer(10);
 
