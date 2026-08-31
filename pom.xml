@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.amin</groupId>
 	<artifactId>java8</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!--test-->
 	<name>java8</name>
 	<description>java 8 new feature</description>
 	<properties>
